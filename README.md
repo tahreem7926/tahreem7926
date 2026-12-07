@@ -1,3 +1,4 @@
+<p align="center">
   <img src="assets/header.svg" width="100%" alt="Tahreem Fatima: AI undergraduate at FAST-NUCES" />
 </p>
 
@@ -45,7 +46,7 @@
 </p>
 <p align="center">
   <a href="https://github.com/tahreem7926/Cherry-Hydration-Website"><img src="assets/p11.svg" width="49%" alt="Cherry Hydration" /></a>
-  <a href="https://github.com/tahreem7926/?tab=repositories"><img src="assets/p-all.svg" width="49%" alt="All repositories" /></a>
+  <a href="https://github.com/tahreem7926?tab=repositories"><img src="assets/p-all.svg" width="49%" alt="All repositories" /></a>
 </p>
 
 <img src="assets/s-activity.svg" width="100%" alt="04 Activity" />
@@ -53,26 +54,13 @@
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=tahreem7926&theme=tokyonight" width="49%" alt="GitHub stats" />
   <img src="https://streak-stats.demolab.com?user=tahreem7926&theme=tokyonight&hide_border=true&background=0F1524" width="49%" alt="Contribution streak" />
-
 </p>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tahreem7926/tahreem7926/output/github-snake-dark.svg" />
-
-    <img src="https://raw.githubusercontent.com/tahreem7926/tahreem7926/output/github-snake.svg" alt="Contribution snake" />
-  </picture>
-</p>
-
----
-
-<p align="center">
-  <sub>Thanks for visiting. Feel free to reach out on <a href="https://www.linkedin.com/in/tahreem-fatima-609a39326">LinkedIn</a> or by <a href="mailto:tahreemfatima12545@gmail.com">email</a>.</sub>
-</p>
-=======
     <img src="https://raw.githubusercontent.com/tahreem7926/tahreem7926/output/github-snake.svg" width="100%" alt="Contribution snake" />
   </picture>
 </p>
 
 <img src="assets/footer.svg" width="100%" alt="Bit waving: thanks for stopping by!" />
-
