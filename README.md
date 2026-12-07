@@ -1,18 +1,11 @@
-<h1 align="center">Hi, I'm Tahreem 👋</h1>
-
 <p align="center">
-  AI student @ FAST-NUCES | Building things with Python & C++</h3>
-<p align="center">
-  <a href="https://github.com/tahreem7926"><img src="https://img.shields.io/badge/GitHub-tahreem7926-181717?style=flat&logo=github" /></a>
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=150&color=0:0d1117,100:1f3b5c&text=Tahreem%20Fatima&fontColor=e6edf3&fontSize=48&fontAlignY=42&desc=Artificial%20Intelligence%20%C2%B7%20FAST-NUCES%20Islamabad&descSize=16&descAlignY=72&descColor=8b949e" width="100%" alt="Tahreem Fatima" />
 </p>
-
----
 
 ### 👩‍💻 About Me
 
 - 🎓 Studying Artificial Intelligence at **FAST-NUCES**
-- 🧠 Learning **Python, C++, Robotics**
-- 👀 **Focus areas:** machine learning, computer vision, robotics, algorithms
+- 🧠 **Focus areas:** machine learning, computer vision, robotics, algorithms
 
 ---
 
