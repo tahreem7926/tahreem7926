@@ -31,14 +31,29 @@
 </table>
 
 ---
-
-### 📈 GitHub Stats
-
-![snake gif](https://raw.githubusercontent.com/tahreem7926/tahreem7926/output/github-snake-dark.svg#gh-dark-mode-only)
-![snake gif](https://raw.githubusercontent.com/tahreem7926/tahreem7926/output/github-snake.svg#gh-light-mode-only)
-
----
+### GitHub Activity
 
 <p align="center">
-  <sub>Thanks for visiting. Feel free to reach out on <a href="https://www.linkedin.com/in/tahreem-fatima-609a39326">LinkedIn</a> or by <a href="mailto:tahreemfatima12545@gmail.com">email</a>.</sub>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=tahreem7926&theme=github_dark" />
+    <img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=tahreem7926&theme=github" alt="Stats" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=tahreem7926&theme=github_dark" />
+    <img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=tahreem7926&theme=github" alt="Languages" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=tahreem7926&theme=github-dark-blue&hide_border=true" />
+    <img src="https://streak-stats.demolab.com?user=tahreem7926&hide_border=true" alt="Contribution streak" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tahreem7926/tahreem7926/output/github-snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/tahreem7926/tahreem7926/output/github-snake.svg" alt="Contribution snake" />
+  </picture>
 </p>
