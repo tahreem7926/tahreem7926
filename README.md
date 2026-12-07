@@ -52,8 +52,8 @@
 <img src="assets/s-activity.svg" width="100%" alt="04 Activity" />
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=tahreem7926&theme=tokyonight" width="49%" alt="GitHub stats" />
-  <img src="https://streak-stats.demolab.com?user=tahreem7926&theme=tokyonight&hide_border=true&background=0F1524" width="49%" alt="Contribution streak" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=tahreem7926&theme=tokyonight" height="180" alt="GitHub stats" />
+  <img src="https://streak-stats.demolab.com?user=tahreem7926&theme=tokyonight&hide_border=true&background=1A1B27&border_radius=5" height="180" alt="Contribution streak" />
 </p>
 
 <p align="center">
