@@ -12,24 +12,30 @@
 
 - 🎓 Studying Artificial Intelligence at **FAST-NUCES**
 - 🧠 Learning **Python, C++, Robotics**
-- 👀 Interested in **Algorithms, Systems programming, and Robotics**
+- 👀 **Focus areas:** machine learning, computer vision, robotics, algorithms
 
 ---
 
-### 🛠️ Tech Stack
+### Tech Stack
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/C%2FC%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white" />
-  <img src="https://img.shields.io/badge/Assembly-6E4C13?style=flat" />
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/-scikit-learn-F7931E?style=flat&logo=scikitlearn&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white" />
-  
-
-</p>
+<table>
+  <tr>
+    <td align="right"><sub><b>LANGUAGES</b></sub></td>
+    <td><img src="https://skillicons.dev/icons?i=python,cpp,c,html,css,js&theme=dark" height="36" alt="Languages" />&nbsp;<img src="https://img.shields.io/badge/x86_Assembly-1f2937?style=flat-square&logo=intel&logoColor=white" alt="Assembly" /></td>
+  </tr>
+  <tr>
+    <td align="right"><sub><b>ML & DATA</b></sub></td>
+    <td><img src="https://skillicons.dev/icons?i=sklearn,opencv&theme=dark" height="36" alt="ML" />&nbsp;<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" /> <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" /> <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter" /></td>
+  </tr>
+  <tr>
+    <td align="right"><sub><b>HARDWARE</b></sub></td>
+    <td><img src="https://skillicons.dev/icons?i=arduino&theme=dark" height="36" alt="Arduino" />&nbsp;<img src="https://img.shields.io/badge/ESP32--CAM-E7352C?style=flat-square&logo=espressif&logoColor=white" alt="ESP32-CAM" /> <img src="https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=mqtt&logoColor=white" alt="MQTT" /></td>
+  </tr>
+  <tr>
+    <td align="right"><sub><b>TOOLS</b></sub></td>
+    <td><img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,cmake&theme=dark" height="36" alt="Tools" />&nbsp;<img src="https://img.shields.io/badge/SFML-8CC445?style=flat-square&logo=sfml&logoColor=white" alt="SFML" /></td>
+  </tr>
+</table>
 
 ---
 
