@@ -12,7 +12,7 @@ jobs:
       contents: write
     runs-on: ubuntu-latest
     steps:
-      # needed so the framing step can read assets/snake-frame.svg
+      # needed so the later steps can read the repo's scripts and assets
       - uses: actions/checkout@v4
 
       # colours match the profile theme: navy -> blue -> lilac squares, rose snake
@@ -26,6 +26,12 @@ jobs:
       # wrap the snake in the terminal-style frame with Bit watching it
       - name: Frame the snake
         run: python3 .github/scripts/frame_snake.py assets/snake-frame.svg dist/github-snake-dark.svg dist/snake-framed.svg
+
+      # live stats card drawn in the profile theme from real GitHub data
+      - name: Draw stats card
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 .github/scripts/make_stats.py tahreem7926 dist/stats.svg
 
       - uses: crazy-max/ghaction-github-pages@v4
         with:

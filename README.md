@@ -18,7 +18,7 @@
 
 <p align="center"><img src="assets/stack.svg" width="100%" alt="Python, C++, C, x86 Assembly, JavaScript, HTML/CSS, scikit-learn, NumPy, Pandas, OpenCV, Jupyter, Arduino, ESP32-CAM, MQTT, Git, CMake, SFML, Visual Studio, VS Code" /></p>
 
-<p align="center"><img src="assets/story.svg" width="100%" alt="Episode 01, The Midnight Bug: Bit the robot crashes the build, fixes it with help from robots Byte and Ping, and ships with git push" /></p>
+<p align="center"><img src="assets/story.svg" width="100%" alt="The robots' story: Bit, Byte and Ping play through three episodes, with an Up next screen between each" /></p>
 
 <img src="assets/s-work.svg" width="100%" alt="03 Work" />
 
@@ -52,8 +52,7 @@
 <img src="assets/s-activity.svg" width="100%" alt="04 Activity" />
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=tahreem7926&theme=tokyonight" height="180" alt="GitHub stats" />
-  <img src="https://streak-stats.demolab.com?user=tahreem7926&theme=tokyonight&hide_border=true&background=1A1B27&border_radius=5" height="180" alt="Contribution streak" />
+  <img src="https://raw.githubusercontent.com/tahreem7926/tahreem7926/output/stats.svg" width="100%" alt="Live GitHub stats: contributions, commits, streaks, languages and the last 30 days" />
 </p>
 
 <p align="center">
