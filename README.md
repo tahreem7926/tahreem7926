@@ -39,14 +39,6 @@
 
 ---
 
-### 📫 Contact Me
-
 <p align="center">
-  <a href="mailto:tahreemfatima12545@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" height="22" />
-  </a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/tahreem-fatima-609a39326">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" height="22" />
-  </a>
+  <sub>Thanks for visiting. Feel free to reach out on <a href="https://www.linkedin.com/in/tahreem-fatima-609a39326">LinkedIn</a> or by <a href="mailto:tahreemfatima12545@gmail.com">email</a>.</sub>
 </p>
