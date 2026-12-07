@@ -57,3 +57,9 @@
     <img src="https://raw.githubusercontent.com/tahreem7926/tahreem7926/output/github-snake.svg" alt="Contribution snake" />
   </picture>
 </p>
+
+---
+
+<p align="center">
+  <sub>Thanks for visiting. Feel free to reach out on <a href="https://www.linkedin.com/in/tahreem-fatima-609a39326">LinkedIn</a> or by <a href="mailto:tahreemfatima12545@gmail.com">email</a>.</sub>
+</p>
