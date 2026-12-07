@@ -1,9 +1,3 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=tahreem7926&theme=github-dark-blue&hide_border=true" />
-    <img src="https://streak-stats.demolab.com?user=tahreem7926&hide_border=true" alt="Contribution streak" />
-  </picture>
-=======
   <img src="assets/header.svg" width="100%" alt="Tahreem Fatima: AI undergraduate at FAST-NUCES" />
 </p>
 
