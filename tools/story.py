@@ -136,6 +136,23 @@ def terminal(lines, red=(), green=(), siren=()):
     for start, end, text, col in lines:
         k = line_no.get(end, 0); line_no[end] = k + 1
         weight = "700" if text.startswith(("✗", "✓")) else "500"
+        y = TY + 50 + k * 24
+        if "█" in text:  # "label ████░░ suffix" -> label, a drawn progress bar that fills up, suffix
+            label = text[:text.index("█")]
+            bars = text[len(label):].split(" ")[0]
+            suffix = text[len(label) + len(bars):]
+            frac = bars.count("█") / len(bars)
+            bx, bw = TX + 18 + len(label) * 7.8, 96
+            g = uid("pb")
+            css.append(f".{g} {{ transform-box: fill-box; transform-origin: 0 50%; animation: {g} {LOOP[0]}s linear infinite; }} "
+                       f"@keyframes {g} {{ 0%, {pc(start)} {{ transform: scaleX(0); }} {pc(start + 1.3)}, 100% {{ transform: scaleX({frac}); }} }}")
+            svg.append(f'<g class="{vis([(start, end)], .15)}">'
+                       f'<text x="{TX+18}" y="{y}" font-family="{MONO}" font-size="13" font-weight="{weight}" fill="{col}" xml:space="preserve">{esc(label.rstrip())}</text>'
+                       f'<rect x="{bx:.0f}" y="{y - 9}" width="{bw}" height="8" rx="4" fill="#1e2740"/>'
+                       f'<rect x="{bx:.0f}" y="{y - 9}" width="{bw}" height="8" rx="4" fill="url(#bar)" class="{g}"/>'
+                       + (f'<text x="{bx + bw + 10:.0f}" y="{y}" font-family="{MONO}" font-size="13" fill="{col}">{esc(suffix.strip())}</text>' if suffix.strip() else "")
+                       + '</g>')
+            continue
         svg.append(f'<text x="{TX+18}" y="{TY + 50 + k*24}" font-family="{MONO}" font-size="13" font-weight="{weight}" fill="{col}" '
                    f'class="{vis([(start, end)], .15)}" xml:space="preserve">{esc(text)}</text>')
 
