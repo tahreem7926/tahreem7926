@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="200" viewBox="0 0 440 200">
+<style>
+  .idx { font: 700 56px 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; fill: #f7768e; fill-opacity: .07; }
+  .cat { font: 600 10.5px 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; fill: #f7768e; letter-spacing: 1.6px; }
+  .ttl { font: 700 20px 'Segoe UI', -apple-system, 'Helvetica Neue', Ubuntu, Arial, sans-serif; fill: #e6e9f5; }
+  .dsc { font: 400 13.5px 'Segoe UI', -apple-system, 'Helvetica Neue', Ubuntu, Arial, sans-serif; fill: #8a93b2; }
+  .tag { font: 500 11.5px 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+  .arrow { font: 500 18px 'Segoe UI', -apple-system, 'Helvetica Neue', Ubuntu, Arial, sans-serif; fill: #3a4566; }
+  .shine { animation: sweep 6s ease-in-out infinite; }
+  .pulse { animation: p 2.4s ease-in-out infinite; }
+  @keyframes sweep { 0% { transform: translateX(-200px); } 60%,100% { transform: translateX(640px); } }
+  @keyframes p { 50% { opacity: .3; } }
+</style>
+<defs>
+  <linearGradient id="sh" x1="0" x2="1"><stop offset="0" stop-color="#f7768e" stop-opacity="0"/><stop offset=".5" stop-color="#f7768e" stop-opacity=".9"/><stop offset="1" stop-color="#f7768e" stop-opacity="0"/></linearGradient>
+  <clipPath id="c"><rect width="440" height="200" rx="16"/></clipPath>
+</defs>
+<g clip-path="url(#c)">
+  <rect width="440" height="200" fill="#0f1524"/>
+  <rect width="440" height="3" fill="#f7768e" fill-opacity=".25"/>
+  <rect class="shine" x="0" width="160" height="3" fill="url(#sh)"/>
+  <text x="420" y="66" text-anchor="end" class="idx">09</text>
+  <circle cx="32" cy="34" r="4" fill="#f7768e" class="pulse"/>
+  <text x="44" y="38" class="cat">GAMES</text>
+  <text x="28" y="74" class="ttl">Maze</text>
+  <text x="28" y="102" class="dsc"><tspan x="28" dy="0">Maze game you can solve by hand or watch solve itself</tspan><tspan x="28" dy="20">with breadth-first search.</tspan></text>
+  <rect x="28" y="154" width="63" height="24" rx="6" fill="#f7768e" fill-opacity=".1" stroke="#f7768e" stroke-opacity=".35"/><text x="38" y="170.5" class="tag" fill="#f7768e">Python</text><rect x="98.2" y="154" width="63" height="24" rx="6" fill="#f7768e" fill-opacity=".1" stroke="#f7768e" stroke-opacity=".35"/><text x="108.2" y="170.5" class="tag" fill="#f7768e">Turtle</text><rect x="168.4" y="154" width="42" height="24" rx="6" fill="#f7768e" fill-opacity=".1" stroke="#f7768e" stroke-opacity=".35"/><text x="178.4" y="170.5" class="tag" fill="#f7768e">BFS</text>
+  <text x="412" y="173" text-anchor="end" class="arrow">↗</text>
+</g>
+<rect x=".5" y=".5" width="439" height="199" rx="16" fill="none" stroke="#1e2740"/>
+</svg>

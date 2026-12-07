@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="200" viewBox="0 0 440 200">
+<style>
+  .t { font: 700 20px 'Segoe UI', -apple-system, 'Helvetica Neue', Ubuntu, Arial, sans-serif; fill: #e6e9f5; }
+  .s { font: 400 13.5px 'Segoe UI', -apple-system, 'Helvetica Neue', Ubuntu, Arial, sans-serif; fill: #8a93b2; }
+  .a { font: 500 26px 'Segoe UI', -apple-system, 'Helvetica Neue', Ubuntu, Arial, sans-serif; fill: #7aa2f7; animation: n 2s ease-in-out infinite; }
+  .b { stroke: url(#g); stroke-width: 1.5; fill: none; stroke-dasharray: 6 6; animation: m 20s linear infinite; }
+  @keyframes n { 50% { transform: translateX(6px); } }
+  @keyframes m { to { stroke-dashoffset: -240; } }
+</style>
+<defs><linearGradient id="g" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#7aa2f7"/><stop offset=".33" stop-color="#9ece6a"/><stop offset=".66" stop-color="#f7768e"/><stop offset="1" stop-color="#e0af68"/></linearGradient></defs>
+<rect x="1" y="1" width="438" height="198" rx="16" fill="#0b0f1a" class="b"/>
+<text x="220.0" y="92" text-anchor="middle" class="t">Browse all repositories</text>
+<text x="220.0" y="118" text-anchor="middle" class="s">source code, notes and builds</text>
+<text x="212.0" y="160" text-anchor="middle" class="a">→</text>
+</svg>

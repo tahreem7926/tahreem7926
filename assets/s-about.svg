@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="64" viewBox="0 0 900 64">
+<style>
+  .n { font: 600 13px 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; fill: #7aa2f7; }
+  .t { font: 700 22px 'Segoe UI', -apple-system, 'Helvetica Neue', Ubuntu, Arial, sans-serif; fill: #e6e9f5; letter-spacing: .5px; }
+  .note { font: 400 12px 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; fill: #8a93b2; }
+  .ln { stroke: url(#g); stroke-width: 1.5; stroke-dasharray: 700; stroke-dashoffset: 700; animation: d 1.6s .2s ease forwards; }
+  .dot { fill: #7aa2f7; animation: p 2s ease-in-out infinite; }
+  @keyframes d { to { stroke-dashoffset: 0; } }
+  @keyframes p { 50% { opacity: .25; } }
+  
+</style>
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#7aa2f7"/><stop offset="1" stop-color="#7aa2f7" stop-opacity="0"/></linearGradient></defs>
+<circle cx="8" cy="34" r="4" class="dot"/>
+<text x="24" y="39" class="n">01</text>
+<text x="56" y="41" class="t">About</text>
+<line x1="135" y1="34" x2="825.0" y2="34" class="ln"/>
+<text x="894" y="38" text-anchor="end" class="note">whoami</text>
+
+</svg>

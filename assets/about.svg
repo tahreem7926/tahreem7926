@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="210" viewBox="0 0 900 210">
+<style>
+  .bio { font: 400 16px 'Segoe UI', -apple-system, 'Helvetica Neue', Ubuntu, Arial, sans-serif; fill: #e6e9f5; }
+  .lbl { font: 600 11px 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; fill: #8a93b2; letter-spacing: 2px; }
+  .k { font: 500 13px 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; fill: #bb9af7; }
+  .v { font: 500 14px 'Segoe UI', -apple-system, 'Helvetica Neue', Ubuntu, Arial, sans-serif; fill: #e6e9f5; }
+  .sep { stroke: #1e2740; }
+  .row { opacity: 0; animation: in .6s ease forwards; }
+  @keyframes in { from { opacity: 0; transform: translateX(10px); } to { opacity: 1; transform: none; } }
+</style>
+<rect x=".5" y=".5" width="899" height="209" rx="16" fill="#0f1524" stroke="#1e2740"/>
+<line x1="488" y1="28" x2="488" y2="182" stroke="#1e2740"/>
+<text x="32" y="44" class="lbl">BIO</text>
+<text x="32" y="82" class="bio"><tspan x="32" dy="0">I'm an Artificial Intelligence undergraduate at</tspan><tspan x="32" dy="24">FAST-NUCES who likes building things end to end:</tspan><tspan x="32" dy="24">from low-level code and algorithms to trained</tspan><tspan x="32" dy="24">models, robots and games.</tspan></text>
+<g class="row" style="animation-delay:0.30s"><text x="520" y="62" class="k">building</text><text x="640" y="62" class="v">Robots · Games · Models</text><line x1="520" y1="74" x2="868" y2="74" class="sep"/></g><g class="row" style="animation-delay:0.45s"><text x="520" y="96" class="k">studying</text><text x="640" y="96" class="v">BS Artificial Intelligence</text><line x1="520" y1="108" x2="868" y2="108" class="sep"/></g><g class="row" style="animation-delay:0.60s"><text x="520" y="130" class="k">interests</text><text x="640" y="130" class="v">ML · Vision · Robotics</text><line x1="520" y1="142" x2="868" y2="142" class="sep"/></g><g class="row" style="animation-delay:0.75s"><text x="520" y="164" class="k">also_into</text><text x="640" y="164" class="v">Algorithms · Systems</text><line x1="520" y1="176" x2="868" y2="176" class="sep"/></g>
+</svg>

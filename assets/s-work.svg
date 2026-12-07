@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="64" viewBox="0 0 900 64">
+<style>
+  .n { font: 600 13px 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; fill: #7aa2f7; }
+  .t { font: 700 22px 'Segoe UI', -apple-system, 'Helvetica Neue', Ubuntu, Arial, sans-serif; fill: #e6e9f5; letter-spacing: .5px; }
+  .note { font: 400 12px 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; fill: #8a93b2; }
+  .ln { stroke: url(#g); stroke-width: 1.5; stroke-dasharray: 700; stroke-dashoffset: 700; animation: d 1.6s .2s ease forwards; }
+  .dot { fill: #7aa2f7; animation: p 2s ease-in-out infinite; }
+  @keyframes d { to { stroke-dashoffset: 0; } }
+  @keyframes p { 50% { opacity: .25; } }
+  
+  .sp-prop { transform-box: fill-box; transform-origin: center; animation: sp-prop .16s linear infinite alternate; }
+  .sp-hov { animation: sp-hov 1.1s ease-in-out infinite alternate; }
+  .sp-jet { animation: sp-jet .2s linear infinite alternate; }
+  .sp-eye { transform-box: fill-box; transform-origin: center; animation: sp-blink 3.6s infinite; }
+  @keyframes sp-prop { from { transform: scaleX(1); } to { transform: scaleX(.2); } }
+  @keyframes sp-hov { to { transform: translateY(-4px); } }
+  @keyframes sp-jet { to { opacity: .3; } }
+  @keyframes sp-blink { 0%, 92%, 100% { transform: scaleY(1); } 96% { transform: scaleY(.1); } }
+  .sp-fly { animation: sp-fly 18s ease-in-out infinite; } @keyframes sp-fly { 0%, 100% { transform: translateX(142px) scaleX(1); } 48% { transform: translateX(767.5px) scaleX(1); } 50% { transform: translateX(767.5px) scaleX(-1); } 98% { transform: translateX(142px) scaleX(-1); } }
+</style>
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#7aa2f7"/><stop offset="1" stop-color="#7aa2f7" stop-opacity="0"/></linearGradient></defs>
+<circle cx="8" cy="34" r="4" class="dot"/>
+<text x="24" y="39" class="n">03</text>
+<text x="56" y="41" class="t">Work</text>
+<line x1="122" y1="34" x2="787.5" y2="34" class="ln"/>
+<text x="894" y="38" text-anchor="end" class="note">11 projects</text>
+<g transform="translate(0,36)"><g class="sp-fly"><g transform="scale(.7)"><g class="sp-hov">
+  <ellipse class="sp-jet" cx="0" cy="0" rx="5" ry="3" fill="#7dcfff" opacity=".7"/>
+  <line x1="0" y1="-26" x2="0" y2="-32" stroke="#565f89" stroke-width="2"/>
+  <ellipse class="sp-prop" cx="0" cy="-33" rx="13" ry="2.2" fill="#565f89"/>
+  <circle cx="0" cy="-14" r="12" fill="#d3d9f5"/>
+  <path d="M-12,-11 A12,12 0 0 0 12,-11 Z" fill="#7dcfff" opacity=".55"/>
+  <circle cx="0" cy="-15" r="6.5" fill="#0b0f1a"/>
+  <g class=""><g class="sp-eye"><circle cx="0" cy="-15" r="3.4" fill="#7dcfff"/><circle cx="1.2" cy="-16.2" r="1" fill="#fff"/></g></g>
+  <rect x="-17" y="-16" width="5" height="3" rx="1.5" fill="#565f89"/><rect x="12" y="-16" width="5" height="3" rx="1.5" fill="#565f89"/>
+</g></g></g></g>
+</svg>
