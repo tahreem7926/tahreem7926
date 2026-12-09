@@ -61,8 +61,31 @@ def scene(cat, col):
     return css, win + f'<g transform="translate(680,222) scale(1.4)">{bot}</g>'
 
 
-def banner(cat, title, desc, tags, repo):
+def featured_scene(col):
+    """Right-hand corner for the Botfolio card: a mini browser showing a generated profile, Bit waving beside it."""
+    css, bot = ch.bit_body("bb", box=False, wave=True, faces={"happy": ""})
+    css += ("\n  .bn-type { stroke-dasharray: 60; animation: bn-type 3.6s steps(12) infinite; }"
+            "\n  @keyframes bn-type { 0% { stroke-dashoffset: 60; } 60%, 100% { stroke-dashoffset: 0; } }"
+            "\n  .bn-walk { animation: bn-walk 6s linear infinite alternate; }"
+            "\n  @keyframes bn-walk { from { transform: translateX(0); } to { transform: translateX(78px); } }")
+    cards = "".join(f'<rect x="{708 + i * 52}" y="182" width="46" height="26" rx="4" fill="{c}" fill-opacity=".22" stroke="{c}" stroke-opacity=".5" '
+                    f'class="bn-blink" style="animation-delay:{i * .6:.1f}s"/>' for i, c in enumerate((ch.BLUE, ch.GREEN, ch.ROSE)))
+    walker_css, walker = ch.bit_body("bw", box=False)
+    win = (f'<rect x="696" y="66" width="176" height="156" rx="10" fill="{BG}" stroke="{BORDER}"/>'
+           f'<path d="M696,84 L696,76 Q696,66 706,66 L862,66 Q872,66 872,76 L872,84 Z" fill="#161e33"/>'
+           f'<circle cx="707" cy="75" r="3" fill="{ch.ROSE}"/><circle cx="717" cy="75" r="3" fill="{ch.AMBER}"/><circle cx="727" cy="75" r="3" fill="{ch.GREEN}"/>'
+           f'<rect x="740" y="71" width="120" height="8" rx="4" fill="{BORDER}"/>'
+           f'<rect x="706" y="94" width="156" height="56" rx="6" fill="{PANEL}" stroke="{BORDER}"/>'
+           f'<path d="M716,114 h60" stroke="{TEXT}" stroke-width="7" stroke-linecap="round" class="bn-type"/>'
+           f'<path d="M716,128 h40" stroke="{MUTED}" stroke-width="4" stroke-linecap="round"/>'
+           f'<g class="bn-walk"><g transform="translate(722,149) scale(.32)">{walker}</g></g>'
+           f'<rect x="706" y="160" width="100" height="6" rx="3" fill="{FAINT}"/>{cards}')
+    return css + walker_css, win + f'<g transform="translate(652,222) scale(1.05)">{bot}</g>'
+
+
+def banner(cat, title, desc, tags, repo, label=None, scene_fn=None, bar=None):
     name, col = CAT[cat]
+    name = label or name
     lines = wrap(desc, 64)[:3]
     desc_svg = "".join(f'<tspan x="40" dy="{0 if i == 0 else 22}">{esc(l)}</tspan>' for i, l in enumerate(lines))
     ty = 160 + 22 * (len(lines) - 1) + 26
@@ -72,7 +95,7 @@ def banner(cat, title, desc, tags, repo):
         pills += (f'<rect x="{x}" y="{ty}" width="{w:.0f}" height="26" rx="7" fill="{col}" fill-opacity=".1" stroke="{col}" stroke-opacity=".35"/>'
                   f'<text x="{x + 11}" y="{ty + 17.5}" class="bn-tag" fill="{col}">{esc(t)}</text>')
         x += w + 8
-    scss, sc = scene(cat, col)
+    scss, sc = scene_fn(col) if scene_fn else scene(cat, col)
     title_size = 34 if len(title) <= 24 else 30
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">
 <style>
@@ -111,7 +134,7 @@ def banner(cat, title, desc, tags, repo):
   <rect width="{W}" height="36" fill="#161e33"/>
   <line x1="0" y1="36" x2="{W}" y2="36" stroke="{BORDER}"/>
   <circle cx="20" cy="18" r="5" fill="#f7768e"/><circle cx="37" cy="18" r="5" fill="#e0af68"/><circle cx="54" cy="18" r="5" fill="#9ece6a"/>
-  <text x="{W / 2}" y="22" text-anchor="middle" class="bn-bar">~/{esc(repo.lower())}</text>
+  <text x="{W / 2}" y="22" text-anchor="middle" class="bn-bar">{esc(bar or "~/" + repo.lower())}</text>
   <text x="{W - 20}" y="22" text-anchor="end" class="bn-bar">@tahreem7926</text>
   <rect y="{H - 3}" width="{W}" height="3" fill="{col}" fill-opacity=".25"/>
   <rect class="bn-shine" x="0" y="{H - 3}" width="160" height="3" fill="url(#bn-sh)"/>

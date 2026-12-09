@@ -401,6 +401,8 @@ def snake_frame():
 </svg>'''
 
 # ── build ───────────────────────────────────────────────────────────────
+FEATURED_DESC = "Type a GitHub username and get an animated profile README, with a cast and a story that fit who you are."
+
 PROJECTS = [
     ("ml", "Seen or Unseen Users?", "Evaluation leakage, error overlap and label-free adaptation in ensemble Human Activity Recognition.", ["Python", "scikit-learn"], "Seen-or-Unseen-Users-in-Ensemble-Human-Activity-Recognition"),
     ("ml", "Housing Price Prediction", "Zameen.com listings: gradient descent written from scratch, compared with a Random Forest.", ["Python", "NumPy", "sklearn"], "Housing-Price-Prediction"),
@@ -427,6 +429,9 @@ if __name__ == "__main__":
     for i, (cat, t, d, tags, repo) in enumerate(PROJECTS, 1):
         write(f"p{i:02d}.svg", card(i, cat, t, d, tags))
     write("p-all.svg", all_repos_card())
+    from make_banners import banner, featured_scene  # the Botfolio card uses the wide banner style
+    write("featured.svg", banner("ml", "Botfolio", FEATURED_DESC, ["JavaScript", "SVG", "GitHub API", "GitHub Pages"], "botfolio",
+                                 label="LIVE APP · OPEN IT", scene_fn=featured_scene, bar="tahreem7926.github.io/botfolio"))
     write("c-linkedin.svg", pill("LINKEDIN", "Tahreem Fatima", "#7aa2f7"))
     write("c-email.svg", pill("EMAIL", "tahreemfatima12545@gmail.com", "#f7768e"))
     write("c-github.svg", pill("GITHUB", "@tahreem7926", "#9ece6a"))

@@ -22,6 +22,10 @@
 
 <img src="assets/s-work.svg" width="100%" alt="03 Work" />
 
+<p align="center">
+  <a href="https://tahreem7926.github.io/botfolio/"><img src="assets/featured.svg" width="100%" alt="Featured live app: Botfolio. Type a GitHub username, get an animated profile README. Open it." /></a>
+</p>
+
 <img src="assets/legend.svg" width="100%" alt="Machine Learning, Robotics and Simulation, Games, Apps and Web" />
 
 <p align="center">
